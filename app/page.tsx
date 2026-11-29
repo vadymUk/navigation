@@ -6,6 +6,7 @@ import { Benefits } from "@/components/Benefits";
 import { Products } from "@/components/Products";
 import { WhatYouGet } from "@/components/WhatYouGet";
 import { Applications } from "@/components/Applications";
+import { NavigationDownloads } from "@/components/NavigationDownloads";
 import { UseCases } from "@/components/UseCases";
 import { Mounts } from "@/components/Mounts";
 import { VideoSection } from "@/components/VideoSection";
@@ -72,6 +73,7 @@ export default function Home() {
         <Products />
         <WhatYouGet />
         <Applications />
+        <NavigationDownloads />
         <UseCases />
         <Mounts />
         <VideoSection />
