@@ -13,6 +13,7 @@ import { HowToOrder } from "@/components/HowToOrder";
 import { Contact, FAQ } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
 import { LanguageProvider } from "@/components/LanguageProvider";
+import { PromoModal } from "@/components/PromoModal";
 import { seo } from "@/data/site";
 
 export const metadata: Metadata = {
@@ -62,6 +63,7 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <LanguageProvider>
+      <PromoModal />
       <Header />
       <main className="overflow-x-hidden">
         <Hero />

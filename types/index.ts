@@ -65,3 +65,36 @@ export type ContactFormData = {
 };
 
 export type ContactFormErrors = Partial<Record<keyof ContactFormData, string>>;
+
+export type PromotionImage = {
+  src: string;
+  alt: string;
+  caption?: string;
+  badge?: string;
+};
+
+export type PromotionTexts = {
+  badge?: string;
+  title: string;
+  description?: string;
+  conditions?: string[];
+  imageCaptions?: string[];
+  imageBadges?: string[];
+  ctaText?: string;
+};
+
+export type Promotion = PromotionTexts & {
+  id: string;
+  enabled: boolean;
+  startsAt?: string;
+  endsAt?: string;
+  images: PromotionImage[];
+  ctaHref?: string;
+  translations?: Partial<Record<"ru" | "pl", PromotionTexts>>;
+};
+
+export type PromotionsSettings = {
+  enabled: boolean;
+  showDelayMs: number;
+  reshowAfterHours: number;
+};
