@@ -8,6 +8,7 @@ import { Container } from "@/components/ui/Container";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import {
+  navigationDownloadFaq,
   navigationDownloadPackages,
   type NavigationDownloadPackageId,
 } from "@/data/navigation-downloads";
@@ -25,7 +26,7 @@ export function NavigationDownloads() {
         <ScrollReveal>
           <SectionHeading
             title="Завантаження навігації"
-            subtitle="Оберіть потрібний пакет навігаційних програм. Оплатіть його на рахунок 47-1020-4144-0000-6102-0246-6241 (PKO Bank, Польща, валюта PLN; рахунок у EURO: 38-1020-4144-0000-6002-0246-6258) або за номером телефону +48576222842. У призначенні платежу обов’язково вкажіть свій номер телефону (наприклад, +380XXXXXXXXX; також можна зв’язатися через Viber, WhatsApp або Telegram). Після зарахування оплати власник сайту надішле код доступу до вибраного пакета на вказаний номер телефону. Введіть код доступу та завантажте готовий комплект для свого планшета. Далі дотримуйтеся інструкції зі встановлення пакета нижче та перегляньте відеоінструкцію на сайті або у TikTok @tirnavigation."
+            subtitle="Оберіть потрібний пакет навігаційних програм. Оплатіть його на рахунок 47-1020-4144-0000-6102-0246-6241 (PKO Bank, Польща, валюта PLN; рахунок у EURO: 38-1020-4144-0000-6002-0246-6258) або за номером телефону +48576222842. У призначенні платежу обов’язково вкажіть свій номер телефону Viber або WhatsApp (наприклад, +380XXXXXXXXX - Viber; +380XXXXXXXXX - WhatsApp). Після зарахування оплати власник сайту надішле код доступу до вибраного пакета на вказаний номер телефону. Введіть код доступу та завантажте готовий комплект для свого планшета. Далі дотримуйтеся інструкції зі встановлення пакета нижче та перегляньте відеоінструкцію на сайті або у TikTok @tirnavigation."
           />
         </ScrollReveal>
 
@@ -114,6 +115,44 @@ export function NavigationDownloads() {
             );
           })}
         </div>
+
+        <section
+          aria-labelledby="navigation-download-faq-title"
+          className="mt-12 sm:mt-16"
+        >
+          <ScrollReveal>
+            <h3
+              id="navigation-download-faq-title"
+              className="mb-6 text-[1.375rem] font-bold leading-tight tracking-tight text-foreground sm:text-3xl"
+            >
+              Поширені запитання про завантаження
+            </h3>
+          </ScrollReveal>
+
+          <div className="grid gap-3 md:grid-cols-2">
+            {navigationDownloadFaq.map((item) => (
+              <details
+                key={item.question}
+                className="group rounded-xl border border-border/70 bg-surface-elevated px-4 py-3"
+              >
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                  <h4 className="text-sm font-semibold text-foreground sm:text-base">
+                    {item.question}
+                  </h4>
+                  <span
+                    className="shrink-0 text-accent transition-transform group-open:rotate-180"
+                    aria-hidden="true"
+                  >
+                    ↓
+                  </span>
+                </summary>
+                <p className="mt-3 border-t border-border pt-3 text-sm leading-relaxed text-muted">
+                  {item.answer}
+                </p>
+              </details>
+            ))}
+          </div>
+        </section>
       </Container>
 
       <NavigationDownloadInstructions />

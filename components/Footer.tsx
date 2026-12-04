@@ -52,9 +52,9 @@ export function Footer() {
           </div>
 
           <div className="lg:col-span-3">
-            <h3 className="mb-4 text-xs font-semibold uppercase tracking-widest text-foreground">
+            <h2 className="mb-4 text-xs font-semibold uppercase tracking-widest text-foreground">
               Розділи
-            </h3>
+            </h2>
             <ul className="grid grid-cols-2 gap-x-4 gap-y-2 sm:grid-cols-1">
               {navigationLinks.map((link) => (
                 <li key={link.href}>
@@ -70,9 +70,9 @@ export function Footer() {
           </div>
 
           <div className="lg:col-span-4">
-            <h3 className="mb-4 text-xs font-semibold uppercase tracking-widest text-foreground">
+            <h2 className="mb-4 text-xs font-semibold uppercase tracking-widest text-foreground">
               Контакти
-            </h3>
+            </h2>
             <ul className="space-y-3 text-sm">
               <li>
                 <a

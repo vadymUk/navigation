@@ -13,19 +13,19 @@ export const downloadAccess: Record<
   DownloadAccess
 > = {
   "igo-navigation": {
-    activationCode: "1234",
+    activationCode: "1a2b3c",
     googleDriveUrl:
       "https://drive.google.com/drive/folders/1qhZYQphoZj2AryNaZmvTANTvmAzUnbPv?usp=sharing",
     isEnabled: true,
   },
   "sygic-truck": {
-    activationCode: "12345",
+    activationCode: "4d5e6f",
     googleDriveUrl:
       "https://drive.google.com/drive/folders/1zOVCzzY3eiXIaCdpV4312UdzpLSm7I0m?usp=sharing",
     isEnabled: true,
   },
   "full-group": {
-    activationCode: "123456",
+    activationCode: "1g2h3i",
     googleDriveUrl:
       "https://drive.google.com/drive/folders/1gQTsDj-egjNCg96ooIYPYy5PhphIiM6W?usp=sharing",
     isEnabled: true,

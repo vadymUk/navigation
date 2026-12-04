@@ -23,23 +23,25 @@ function FaqAccordion() {
             key={item.id}
             className="overflow-hidden rounded-2xl border border-border bg-surface-elevated transition-colors hover:border-accent/20"
           >
-            <button
-              type="button"
-              onClick={() => setOpenId(isOpen ? null : item.id)}
-              className="flex w-full min-h-[56px] items-center justify-between gap-4 p-4 text-left sm:p-5"
-              aria-expanded={isOpen}
-            >
-              <span className="text-sm font-medium text-foreground sm:text-base">
-                {item.question}
-              </span>
-              <ChevronDown
-                size={20}
-                className={cn(
-                  "shrink-0 text-muted transition-transform duration-200",
-                  isOpen && "rotate-180",
-                )}
-              />
-            </button>
+            <h3>
+              <button
+                type="button"
+                onClick={() => setOpenId(isOpen ? null : item.id)}
+                className="flex w-full min-h-[56px] items-center justify-between gap-4 p-4 text-left sm:p-5"
+                aria-expanded={isOpen}
+              >
+                <span className="text-sm font-medium text-foreground sm:text-base">
+                  {item.question}
+                </span>
+                <ChevronDown
+                  size={20}
+                  className={cn(
+                    "shrink-0 text-muted transition-transform duration-200",
+                    isOpen && "rotate-180",
+                  )}
+                />
+              </button>
+            </h3>
             <div
               className={cn(
                 "grid transition-all duration-200",

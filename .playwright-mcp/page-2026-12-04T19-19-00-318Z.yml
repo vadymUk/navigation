@@ -1,0 +1,865 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - link "TRUCK TAB EUROPE" [ref=e5] [cursor=pointer]:
+          - /url: "#hero"
+          - generic [ref=e14]:
+            - generic [ref=e15]: TRUCK TAB
+            - generic [ref=e16]: EUROPE
+        - list [ref=e17]:
+          - listitem [ref=e18]:
+            - link "Strona główna" [ref=e1335] [cursor=pointer]:
+              - /url: "#hero"
+          - listitem [ref=e20]:
+            - link "Tablety" [ref=e1336] [cursor=pointer]:
+              - /url: "#products"
+          - listitem [ref=e22]:
+            - link "Aplikacje" [ref=e1337] [cursor=pointer]:
+              - /url: "#applications"
+          - listitem [ref=e24]:
+            - link "Pobieranie" [ref=e1338] [cursor=pointer]:
+              - /url: "#downloads"
+          - listitem [ref=e26]:
+            - link "Uchwyty" [ref=e1339] [cursor=pointer]:
+              - /url: "#mounts"
+          - listitem [ref=e28]:
+            - link "Wideo" [ref=e1340] [cursor=pointer]:
+              - /url: "#video"
+          - listitem [ref=e30]:
+            - link "FAQ" [ref=e31] [cursor=pointer]:
+              - /url: "#faq"
+          - listitem [ref=e32]:
+            - link "Kontakt" [ref=e1341] [cursor=pointer]:
+              - /url: "#contact"
+        - generic [ref=e34]:
+          - generic "Мова сайту" [ref=e35]:
+            - button "uk" [ref=e36]
+            - button "ru" [ref=e37]
+            - button "pl" [active] [pressed] [ref=e38]
+          - link "Zamów" [ref=e1342] [cursor=pointer]:
+            - /url: "#contact"
+  - main [ref=e40]:
+    - generic [ref=e41]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]: Gotowy zestaw tabletu dla TIR
+          - heading "Samsung Galaxy Tab dla kierowców ciężarówek w Europie" [level=1] [ref=e1343]
+          - paragraph [ref=e50]:
+            - text: Kupujesz nie tylko tablet, ale
+            - strong [ref=e51]: gotowy zestaw nawigacyjno-multimedialny
+            - text: "do kabiny ciężarówki. Aplikacje są już zainstalowane: podłącz i ruszaj w drogę."
+          - generic [ref=e52]:
+            - generic [ref=e53]: Nawigacja dla TIR
+            - generic [ref=e57]: Aplikacje dla kierowcy
+            - generic [ref=e64]: Filmy i TV
+            - generic [ref=e69]: Gotowy zestaw
+          - generic [ref=e75]:
+            - generic [ref=e76]: Sygic Truck
+            - generic [ref=e77]: iGO Primo NextGen 3 шт.
+            - generic [ref=e78]: TomTom GO Navigation
+            - generic [ref=e79]: CamSam plus
+            - generic [ref=e80]: YouTube Premium bez reklam
+            - generic [ref=e81]: + 10 innych aplikacji
+          - generic [ref=e82]:
+            - link "Zamów tablet" [ref=e1344] [cursor=pointer]:
+              - /url: "#contact"
+            - link "Zobacz tablety" [ref=e1345] [cursor=pointer]:
+              - /url: "#products"
+          - generic [ref=e87]:
+            - paragraph [ref=e88]: "Jak zamówić: wybierz model → skontaktuj się z nami → odbierz gotowy zestaw"
+            - link "+48 576 222 842" [ref=e89] [cursor=pointer]:
+              - /url: tel:+48576222842
+        - img "Планшет Samsung Galaxy Tab у кабіні вантажівки з навігацією" [ref=e95]
+      - link "Прокрутити далі" [ref=e97] [cursor=pointer]:
+        - /url: "#benefits"
+        - generic [ref=e98]: Dalej
+    - region "Гарантії та переваги сервісу" [ref=e101]:
+      - generic [ref=e103]:
+        - generic [ref=e109]:
+          - paragraph [ref=e110]: Przygotowany do pracy
+          - paragraph [ref=e111]: Tablet jest skonfigurowany i gotowy do użycia w kabinie
+        - generic [ref=e117]:
+          - paragraph [ref=e118]: Aplikacje są instalowane przed przekazaniem
+          - paragraph [ref=e119]: Wszystkie aplikacje są instalowane przed odbiorem zestawu
+        - generic [ref=e125]:
+          - paragraph [ref=e126]: Możliwa jest indywidualna konfiguracja
+          - paragraph [ref=e127]: Dobierzemy konfigurację do Twoich tras i potrzeb
+        - generic [ref=e133]:
+          - paragraph [ref=e134]: Można dodać inne aplikacje
+          - paragraph [ref=e135]: Zainstalujemy dodatkowe aplikacje na Twoje życzenie
+    - generic [ref=e137]:
+      - generic [ref=e139]:
+        - heading "Dlaczego wybierają nas klienci" [level=2] [ref=e1346]
+        - paragraph [ref=e141]: Gotowe rozwiązanie do nawigacji i multimediów w samochodzie ciężarowym
+      - generic [ref=e142]:
+        - article [ref=e144]:
+          - heading "Gotowy do pracy" [level=3] [ref=e1347]
+          - paragraph [ref=e149]: "Otrzymujesz skonfigurowany tablet: podłącz go i korzystaj od razu w trasie."
+        - article [ref=e151]:
+          - heading "Nawigacja dla TIR" [level=3] [ref=e1348]
+          - paragraph [ref=e156]: Wstępnie zainstalowane rozwiązania nawigacyjne dla ciężarówek w Europie.
+        - article [ref=e158]:
+          - heading "Filmy i TV w trasie" [level=3] [ref=e1349]
+          - paragraph [ref=e164]: Aplikacje multimedialne do odpoczynku podczas postojów i noclegów.
+        - article [ref=e166]:
+          - heading "Aplikacje dla kierowcy" [level=3] [ref=e1350]
+          - paragraph [ref=e174]: Przydatne narzędzia do pracy z tachografem, parkingami i usługami dla kierowców.
+        - article [ref=e176]:
+          - heading "Możliwość instalacji dodatkowych aplikacji" [level=3] [ref=e1351]
+          - paragraph [ref=e181]: Na Twoje życzenie dodamy inne aplikacje dostosowane do potrzeb.
+        - article [ref=e183]:
+          - heading "Pomoc przed zamówieniem" [level=3] [ref=e1352]
+          - paragraph [ref=e188]: Pomożemy dobrać tablet, aplikacje i uchwyt do Twojego pojazdu.
+    - generic [ref=e190]:
+      - generic [ref=e192]:
+        - heading "Tablety Samsung Galaxy Tab" [level=2] [ref=e1353]
+        - paragraph [ref=e194]: Wybierz model do swojej kabiny i tras po Europie
+      - generic [ref=e195]:
+        - article [ref=e197]:
+          - generic [ref=e198]:
+            - img "Samsung Galaxy Tab A11 4RAM/64GB" [ref=e199]
+            - generic [ref=e200]: Wi-Fi
+          - generic [ref=e206]:
+            - heading "Tab A11 4/64" [level=3] [ref=e207]
+            - paragraph [ref=e208]: Samsung Galaxy Tab A11 4RAM/64GB
+            - paragraph [ref=e212]: Kompaktowy format do małej kabiny
+            - paragraph [ref=e213]: Kompaktowy tablet 8,7" do kabiny ciężarówki, wygodny do nawigacji i codziennego użytku w trasie.
+            - generic [ref=e214]:
+              - generic [ref=e215]: Wyświetlacz 8,7"
+              - generic [ref=e216]: Wi-Fi
+              - generic [ref=e217]: Android 15
+            - paragraph [ref=e218]: "Pamięć: 64 ГБ"
+            - paragraph [ref=e219]: 1 150 zl
+            - generic [ref=e220]:
+              - link "Zamów" [ref=e1354] [cursor=pointer]:
+                - /url: "#contact"
+              - link "Aplikacje" [ref=e1355] [cursor=pointer]:
+                - /url: "#applications"
+        - article [ref=e224]:
+          - generic [ref=e225]:
+            - img "Samsung Galaxy Tab A11 LTE 4RAM/64GB 5G" [ref=e226]
+            - generic [ref=e227]: LTE
+          - generic [ref=e230]:
+            - heading "Tab A11 LTE 4/64 5G" [level=3] [ref=e231]
+            - paragraph [ref=e232]: Samsung Galaxy Tab A11 LTE 4RAM/64GB 5G
+            - paragraph [ref=e236]: "Internet w trasie: LTE do nawigacji i Wi-Fi"
+            - paragraph [ref=e237]: Ten sam wygodny format 8,7" z obsługą internetu mobilnego do nawigacji i Wi-Fi.
+            - generic [ref=e238]:
+              - generic [ref=e239]: Wyświetlacz 8,7"
+              - generic [ref=e240]: 5G
+              - generic [ref=e241]: Wi-Fi
+              - generic [ref=e242]: Android 15
+            - paragraph [ref=e243]: "Pamięć: 64 ГБ"
+            - paragraph [ref=e244]: 1 300 zl
+            - generic [ref=e245]:
+              - link "Zamów" [ref=e1356] [cursor=pointer]:
+                - /url: "#contact"
+              - link "Aplikacje" [ref=e1357] [cursor=pointer]:
+                - /url: "#applications"
+        - article [ref=e249]:
+          - generic [ref=e250]:
+            - img "Samsung Galaxy Tab A11 8RAM/128GB" [ref=e251]
+            - generic [ref=e252]: Wi-Fi
+          - generic [ref=e258]:
+            - heading "Tab A11 8/128" [level=3] [ref=e259]
+            - paragraph [ref=e260]: Samsung Galaxy Tab A11 8RAM/128GB
+            - paragraph [ref=e264]: Kompaktowy i wydajny do pracy oraz nawigacji
+            - paragraph [ref=e265]: Kompaktowy i wydajny tablet 8,7" 8/128 do pracy i kabiny ciężarówki, wygodny w trasie.
+            - generic [ref=e266]:
+              - generic [ref=e267]: Wyświetlacz 8,7"
+              - generic [ref=e268]: Wi-Fi
+              - generic [ref=e269]: Android 15
+              - generic [ref=e270]: 8 GB RAM
+              - generic [ref=e271]: 128 GB pamięci
+            - paragraph [ref=e272]: "Pamięć: 128 ГБ"
+            - paragraph [ref=e273]: 1 550 zl
+            - generic [ref=e274]:
+              - link "Zamów" [ref=e1358] [cursor=pointer]:
+                - /url: "#contact"
+              - link "Aplikacje" [ref=e1359] [cursor=pointer]:
+                - /url: "#applications"
+        - article [ref=e278]:
+          - generic [ref=e279]:
+            - img "Samsung Galaxy Tab A11 LTE 8RAM/128GB 5G" [ref=e280]
+            - generic [ref=e281]: LTE
+          - generic [ref=e284]:
+            - heading "Tab A11 LTE 8/128 5G" [level=3] [ref=e285]
+            - paragraph [ref=e286]: Samsung Galaxy Tab A11 LTE 8RAM/128GB 5G
+            - paragraph [ref=e290]: Kompaktowy i wydajny do pracy oraz nawigacji z obsługą 5G dla szybkiego internetu w trasie
+            - paragraph [ref=e291]: Kompaktowy i wydajny tablet 8,7" 8/128 do kabiny ciężarówki z obsługą internetu LTE i Wi-Fi.
+            - generic [ref=e292]:
+              - generic [ref=e293]: Wyświetlacz 8,7"
+              - generic [ref=e294]: 5G
+              - generic [ref=e295]: Wi-Fi
+              - generic [ref=e296]: Android 15
+              - generic [ref=e297]: 8 GB RAM
+              - generic [ref=e298]: 128 GB pamięci
+            - paragraph [ref=e299]: "Pamięć: 128 ГБ"
+            - paragraph [ref=e300]: 1 700 zl
+            - generic [ref=e301]:
+              - link "Zamów" [ref=e1360] [cursor=pointer]:
+                - /url: "#contact"
+              - link "Aplikacje" [ref=e1361] [cursor=pointer]:
+                - /url: "#applications"
+        - article [ref=e305]:
+          - generic [ref=e306]:
+            - img "Samsung Galaxy Tab A11+ 6RAM/128GB" [ref=e307]
+            - generic [ref=e308]: Wi-Fi
+          - generic [ref=e314]:
+            - heading "Tab A11+ 6/128" [level=3] [ref=e315]
+            - paragraph [ref=e316]: Samsung Galaxy Tab A11+ 6RAM/128GB
+            - paragraph [ref=e320]: Duży ekran do nawigacji i multimediów
+            - paragraph [ref=e321]: Duży ekran 11" do wygodnej nawigacji, multimediów i pracy z kilkoma aplikacjami jednocześnie.
+            - generic [ref=e322]:
+              - generic [ref=e323]: 11" дисплей
+              - generic [ref=e324]: Wi-Fi
+              - generic [ref=e325]: 6 ГБ RAM
+              - generic [ref=e326]: 128 GB pamięci
+            - paragraph [ref=e327]: "Pamięć: 128 ГБ"
+            - paragraph [ref=e328]: 1 500 zl
+            - generic [ref=e329]:
+              - link "Zamów" [ref=e1362] [cursor=pointer]:
+                - /url: "#contact"
+              - link "Aplikacje" [ref=e1363] [cursor=pointer]:
+                - /url: "#applications"
+        - article [ref=e333]:
+          - generic [ref=e334]:
+            - img "Samsung Galaxy Tab A11+ LTE 6RAM/128GB 5G" [ref=e335]
+            - generic [ref=e336]: LTE
+          - generic [ref=e339]:
+            - heading "Tab A11+ 6/128 LTE 5G" [level=3] [ref=e340]
+            - paragraph [ref=e341]: Samsung Galaxy Tab A11+ LTE 6RAM/128GB 5G
+            - paragraph [ref=e345]: Duży ekran do nawigacji i multimediów z obsługą 5G dla szybkiego internetu w trasie
+            - paragraph [ref=e346]: Duży ekran 11" do nawigacji, multimediów i pracy z kilkoma aplikacjami oraz obsługą LTE i Wi-Fi.
+            - generic [ref=e347]:
+              - generic [ref=e348]: 11" дисплей
+              - generic [ref=e349]: 5G
+              - generic [ref=e350]: Wi-Fi
+              - generic [ref=e351]: 6 ГБ RAM
+              - generic [ref=e352]: 128 GB pamięci
+            - paragraph [ref=e353]: "Pamięć: 128 ГБ"
+            - paragraph [ref=e354]: 1 650 zl
+            - generic [ref=e355]:
+              - link "Zamów" [ref=e1364] [cursor=pointer]:
+                - /url: "#contact"
+              - link "Aplikacje" [ref=e1365] [cursor=pointer]:
+                - /url: "#applications"
+      - generic [ref=e360]:
+        - heading "Nie wiesz, który model wybrać?" [level=3] [ref=e1366]
+        - paragraph [ref=e362]: "Zadzwoń: pomożemy dobrać tablet do Twojego pojazdu i tras."
+        - link "Uzyskaj konsultację" [ref=e1367] [cursor=pointer]:
+          - /url: "#contact"
+    - generic [ref=e368]:
+      - generic [ref=e370]:
+        - heading "Co otrzymujesz" [level=2] [ref=e1368]
+        - paragraph [ref=e372]: Pełny zestaw do pracy i odpoczynku w trasie, a nie tylko tablet
+      - generic [ref=e373]:
+        - generic [ref=e375]:
+          - heading "Tablet Samsung" [level=3] [ref=e1369]
+          - paragraph [ref=e380]: Oryginalny tablet Galaxy Tab w wybranym modelu
+        - generic [ref=e382]:
+          - heading "Wstępnie zainstalowane aplikacje" [level=3] [ref=e1370]
+          - paragraph [ref=e387]: Minimalny pakiet aplikacji do nawigacji i pracy
+        - generic [ref=e389]:
+          - heading "Skonfigurowana nawigacja" [level=3] [ref=e1371]
+          - paragraph [ref=e396]: Gotowe do użycia rozwiązania nawigacyjne dla TIR
+        - generic [ref=e398]:
+          - heading "Aplikacje multimedialne" [level=3] [ref=e1372]
+          - paragraph [ref=e403]: Aplikacje do wideo i TV z obsługiwanymi treściami
+        - generic [ref=e405]:
+          - heading "Aplikacje dla kierowców" [level=3] [ref=e1373]
+          - paragraph [ref=e413]: Narzędzia do tachografu, parkingów i usług
+        - generic [ref=e415]:
+          - heading "Dodatkowe aplikacje" [level=3] [ref=e1374]
+          - paragraph [ref=e421]: Możliwość instalacji innych aplikacji na życzenie
+        - generic [ref=e423]:
+          - heading "Uchwyt (opcjonalnie)" [level=3] [ref=e1375]
+          - paragraph [ref=e429]: Dobierzemy uchwyt do Twojego pojazdu i tabletu
+      - generic [ref=e436]:
+        - paragraph [ref=e437]: Gotowy do użycia zaraz po odbiorze
+        - paragraph [ref=e438]: "Podłącz tablet w kabinie: nawigacja, aplikacje dla kierowcy i multimedia są już skonfigurowane."
+    - generic [ref=e440]:
+      - generic [ref=e442]:
+        - heading "Minimalny pakiet aplikacji" [level=2] [ref=e1376]
+        - paragraph [ref=e444]: Wstępnie zainstalowane aplikacje podzielone na kategorie dla wygody
+      - generic [ref=e445]:
+        - generic [ref=e447]:
+          - generic [ref=e448]:
+            - generic [ref=e453]:
+              - heading "NAVIGATION" [level=3] [ref=e454]
+              - paragraph [ref=e455]: Nawigacja i trasy dla samochodów ciężarowych w Europie
+            - generic [ref=e456]: 6 програм
+          - generic [ref=e457]:
+            - article [ref=e458]:
+              - heading "Sygic Truck" [level=4] [ref=e459]
+              - paragraph [ref=e460]: Najnowsza wersja nawigacji zaprojektowana specjalnie dla samochodów ciężarowych. Pomaga wyznaczać trasy z uwzględnieniem parametrów pojazdu i ograniczeń drogowych.
+            - article [ref=e461]:
+              - heading "Tottom Go Truck" [level=4] [ref=e462]
+              - paragraph [ref=e463]: Znana i popularna nawigacja dla samochodów ciężarowych. Pomaga wyznaczać trasy z uwzględnieniem parametrów pojazdu i ograniczeń drogowych.
+            - article [ref=e464]:
+              - heading "iGO Primo NextGen" [level=4] [ref=e465]
+              - paragraph [ref=e466]: Rozwiązanie nawigacyjne do podróży po Europie, z możliwością korzystania z map offline zależnie od konfiguracji.
+            - article [ref=e467]:
+              - heading "iGO World NextGen" [level=4] [ref=e468]
+              - paragraph [ref=e469]: Rozwiązanie nawigacyjne do podróży po Europie, z możliwością korzystania z map offline zależnie od konfiguracji.
+            - article [ref=e470]:
+              - heading "iGO Avic NextGen" [level=4] [ref=e471]
+              - paragraph [ref=e472]: Rozwiązanie nawigacyjne do podróży po Europie, z możliwością korzystania z map offline zależnie od konfiguracji.
+            - article [ref=e473]:
+              - heading "Google Maps" [level=4] [ref=e474]
+              - paragraph [ref=e475]: Wyszukiwanie adresów, firm, serwisów, stacji paliw, restauracji i innych miejsc na trasie.
+        - generic [ref=e477]:
+          - generic [ref=e478]:
+            - generic [ref=e486]:
+              - heading "DRIVER TOOLS" [level=3] [ref=e487]
+              - paragraph [ref=e488]: "Narzędzia dla kierowcy: tachograf, usługi, trasy i ostrzeżenia"
+            - generic [ref=e489]: 5 програм
+          - generic [ref=e490]:
+            - article [ref=e491]:
+              - heading "CamSam plus" [level=4] [ref=e492]
+              - paragraph [ref=e493]: Pomaga kierowcy otrzymywać informacje o fotoradarach i innych ostrzeżeniach dostępnych w usłudze.
+            - article [ref=e494]:
+              - heading "LKW App" [level=4] [ref=e495]
+              - paragraph [ref=e496]: Przydatne informacje dla kierowców ciężarówek, w tym miejsca i usługi istotne w trasie.
+            - article [ref=e497]:
+              - heading "TachoPlus" [level=4] [ref=e498]
+              - paragraph [ref=e499]: Narzędzia do pracy z informacjami dotyczącymi tachografu i czasu pracy kierowcy.
+            - article [ref=e500]:
+              - heading "Map2Geo" [level=4] [ref=e501]
+              - paragraph [ref=e502]: Narzędzie do pracy z trasami oraz przesyłania i konwersji danych tras między rozwiązaniami nawigacyjnymi.
+            - article [ref=e503]:
+              - heading "Droid Dash Cam" [level=4] [ref=e504]
+              - paragraph [ref=e505]: Aplikacja do nagrywania obrazu z kamery samochodowej i oglądania nagranego materiału.
+        - generic [ref=e507]:
+          - generic [ref=e508]:
+            - generic [ref=e516]:
+              - heading "MULTIMEDIA" [level=3] [ref=e517]
+              - paragraph [ref=e518]: Wideo i TV przez obsługiwane aplikacje multimedialne
+            - generic [ref=e519]: 8 програм
+          - generic [ref=e520]:
+            - article [ref=e521]:
+              - heading "Anwap Movies" [level=4] [ref=e522]
+              - paragraph [ref=e523]: Aplikacja multimedialna do oglądania materiałów wideo.
+            - article [ref=e524]:
+              - heading "AllaTV" [level=4] [ref=e525]
+              - paragraph [ref=e526]: Aplikacja do oglądania treści wideo przez internet.
+            - article [ref=e527]:
+              - heading "IPTV Pro" [level=4] [ref=e528]
+              - paragraph [ref=e529]: Odtwarzacz strumieni IPTV umożliwiający korzystanie z kompatybilnych list IPTV. Do oglądania treści telewizyjnych przez internet.
+            - article [ref=e530]:
+              - heading "YouTube Premium" [level=4] [ref=e531]
+              - paragraph [ref=e532]: Wersja premium YouTube bez reklam z możliwością oglądania wideo offline.
+            - article [ref=e533]:
+              - heading "HD Spin TV" [level=4] [ref=e534]
+              - paragraph [ref=e535]: Aplikacja do oglądania telewizji i treści wideo w wysokiej rozdzielczości przez internet.
+            - article [ref=e536]:
+              - heading "Lift" [level=4] [ref=e537]
+              - paragraph [ref=e538]: Do oglądania treści wideo przez internet.
+            - article [ref=e539]:
+              - heading "Football Live" [level=4] [ref=e540]
+              - paragraph [ref=e541]: Aplikacja do oglądania na żywo transmisji meczów piłkarskich przez internet.
+            - article [ref=e542]:
+              - heading "Zona TV" [level=4] [ref=e543]
+              - paragraph [ref=e544]: Aplikacja do oglądania telewizji i treści wideo przez internet.
+      - generic [ref=e545]:
+        - generic [ref=e546]:
+          - paragraph [ref=e547]: Na życzenie klienta możemy zainstalować dodatkowe aplikacje.
+          - paragraph [ref=e548]: Aplikacje innych firm są własnością ich twórców. Niektóre usługi mogą wymagać osobnej subskrypcji lub licencji. Aplikacje multimedialne działają z obsługiwanymi treściami i listami odtwarzania.
+          - link "Zapytaj o dodatkowe aplikacje" [ref=e1377] [cursor=pointer]:
+            - /url: "#contact"
+        - generic [ref=e551]:
+          - heading "Potrzebujesz innej konfiguracji aplikacji?" [level=3] [ref=e1378]
+          - paragraph [ref=e553]: Powiedz, jakich aplikacji potrzebujesz, a przygotujemy indywidualny pakiet.
+          - link "Omów konfigurację" [ref=e1379] [cursor=pointer]:
+            - /url: "#contact"
+    - generic [ref=e557]:
+      - generic [ref=e558]:
+        - generic [ref=e560]:
+          - heading "Pobieranie nawigacji" [level=2] [ref=e1380]
+          - paragraph [ref=e562]: "Оберіть потрібний пакет навігаційних програм. Оплатіть його на рахунок 47-1020-4144-0000-6102-0246-6241 (PKO Bank, Польща, валюта PLN; рахунок у EURO: 38-1020-4144-0000-6002-0246-6258) або за номером телефону +48576222842. У призначенні платежу обов’язково вкажіть свій номер телефону Viber або WhatsApp (наприклад, +380XXXXXXXXX - Viber; +380XXXXXXXXX - WhatsApp). Після зарахування оплати власник сайту надішле код доступу до вибраного пакета на вказаний номер телефону. Введіть код доступу та завантажте готовий комплект для свого планшета. Далі дотримуйтеся інструкції зі встановлення пакета нижче та перегляньте відеоінструкцію на сайті або у TikTok @tirnavigation."
+        - generic [ref=e563]:
+          - article [ref=e565]:
+            - img "Планшет Samsung Galaxy Tab для навігації TIR" [ref=e567]
+            - generic [ref=e572]:
+              - heading "Minimalny" [level=3] [ref=e1381]
+              - paragraph [ref=e574]: Minimalny zestaw do komfortowych podróży po Europie.
+              - generic [ref=e575]:
+                - paragraph [ref=e576]: Pakiet zawiera
+                - group [ref=e577]:
+                  - generic "Pokaż listę aplikacji 7 ↓" [ref=e1382] [cursor=pointer]:
+                    - generic [ref=e579]:
+                      - text: Pokaż listę aplikacji
+                      - generic [ref=e580]:
+                        - text: "7"
+                        - generic [ref=e581]: ↓
+              - generic [ref=e582]:
+                - generic [ref=e583]: Cena
+                - paragraph [ref=e584]: 50 PLN
+              - generic [ref=e586]:
+                - generic [ref=e587]:
+                  - generic [ref=e588]: Kod dostępu
+                  - generic [ref=e589]:
+                    - textbox "Kod dostępu" [ref=e1383]:
+                      - /placeholder: Wprowadź kod dostępu
+                    - button "Pokaż kod" [ref=e1384]
+                - status [ref=e595]
+                - generic [ref=e596]:
+                  - button "Sprawdź kod" [ref=e1385]
+                  - button "Pobierz" [disabled] [ref=e1386]
+          - article [ref=e604]:
+            - img "Планшет Samsung Galaxy Tab для навігації TIR" [ref=e606]
+            - generic [ref=e614]:
+              - heading "Średni" [level=3] [ref=e1387]
+              - paragraph [ref=e616]: Optymalny zestaw do komfortowych podróży po Europie.
+              - generic [ref=e617]:
+                - paragraph [ref=e618]: Pakiet zawiera
+                - group [ref=e619]:
+                  - generic "Pokaż listę aplikacji 12 ↓" [ref=e1388] [cursor=pointer]:
+                    - generic [ref=e621]:
+                      - text: Pokaż listę aplikacji
+                      - generic [ref=e622]:
+                        - text: "12"
+                        - generic [ref=e623]: ↓
+              - generic [ref=e624]:
+                - generic [ref=e625]: Cena
+                - paragraph [ref=e626]: 100 PLN
+              - generic [ref=e628]:
+                - generic [ref=e629]:
+                  - generic [ref=e630]: Kod dostępu
+                  - generic [ref=e631]:
+                    - textbox "Kod dostępu" [ref=e1389]:
+                      - /placeholder: Wprowadź kod dostępu
+                    - button "Pokaż kod" [ref=e1390]
+                - status [ref=e637]
+                - generic [ref=e638]:
+                  - button "Sprawdź kod" [ref=e1391]
+                  - button "Pobierz" [disabled] [ref=e1392]
+          - article [ref=e646]:
+            - img "Планшет Samsung Galaxy Tab для навігації TIR" [ref=e648]
+            - generic [ref=e655]:
+              - heading "Pełny pakiet" [level=3] [ref=e1393]
+              - paragraph [ref=e657]: Pełny zestaw do komfortowych podróży po Europie.
+              - generic [ref=e658]:
+                - paragraph [ref=e659]: Pakiet zawiera
+                - group [ref=e660]:
+                  - generic "Pokaż listę aplikacji 17 ↓" [ref=e1394] [cursor=pointer]:
+                    - generic [ref=e662]:
+                      - text: Pokaż listę aplikacji
+                      - generic [ref=e663]:
+                        - text: "17"
+                        - generic [ref=e664]: ↓
+              - generic [ref=e665]:
+                - generic [ref=e666]: Cena
+                - paragraph [ref=e667]: 150 PLN
+              - generic [ref=e669]:
+                - generic [ref=e670]:
+                  - generic [ref=e671]: Kod dostępu
+                  - generic [ref=e672]:
+                    - textbox "Kod dostępu" [ref=e1395]:
+                      - /placeholder: Wprowadź kod dostępu
+                    - button "Pokaż kod" [ref=e1396]
+                - status [ref=e678]
+                - generic [ref=e679]:
+                  - button "Sprawdź kod" [ref=e1397]
+                  - button "Pobierz" [disabled] [ref=e1398]
+        - region "Często zadawane pytania dotyczące pobierania" [ref=e1399]:
+          - heading "Często zadawane pytania dotyczące pobierania" [level=3] [ref=e1400]
+          - generic [ref=e689]:
+            - group [ref=e690]:
+              - generic [ref=e1401] [cursor=pointer]:
+                - heading "Jak wybrać odpowiedni pakiet?" [level=4] [ref=e1402]
+                - generic [aria-hidden] [ref=e693]: ↓
+              - paragraph [ref=e1334]: W karcie każdego pakietu rozwiń „Pokaż listę aplikacji”, aby sprawdzić zawartość, i porównaj opcje przed płatnością.
+            - group [ref=e694]:
+              - generic [ref=e1403] [cursor=pointer]:
+                - heading "Jak otrzymać kod dostępu?" [level=4] [ref=e1404]
+                - generic [aria-hidden] [ref=e697]: ↓
+            - group [ref=e698]:
+              - generic [ref=e1405] [cursor=pointer]:
+                - heading "Gdzie wpisać kod i jak pobrać pakiet?" [level=4] [ref=e1406]
+                - generic [aria-hidden] [ref=e701]: ↓
+            - group [ref=e702]:
+              - generic [ref=e1407] [cursor=pointer]:
+                - heading "Co zrobić, jeśli kod nie działa?" [level=4] [ref=e1408]
+                - generic [aria-hidden] [ref=e705]: ↓
+            - group [ref=e706]:
+              - generic [ref=e1409] [cursor=pointer]:
+                - heading "Jakie wymagania musi spełniać tablet?" [level=4] [ref=e1410]
+                - generic [aria-hidden] [ref=e709]: ↓
+            - group [ref=e710]:
+              - generic [ref=e1411] [cursor=pointer]:
+                - heading "Jak zainstalować pobrany pakiet?" [level=4] [ref=e1412]
+                - generic [aria-hidden] [ref=e713]: ↓
+      - generic [ref=e714]:
+        - heading "Jak pobrać i zainstalować nawigację" [level=3] [ref=e1413]
+        - list [ref=e717]:
+          - listitem [ref=e718]:
+            - article [ref=e720]:
+              - generic [ref=e721]:
+                - generic [ref=e722]: "1"
+                - generic [ref=e723]:
+                  - paragraph [ref=e724]: Etap 1
+                  - heading "Wybór pakietu" [level=4] [ref=e1414]
+              - paragraph [ref=e726]: "Wybierz odpowiedni pakiet aplikacji nawigacyjnych z karty powyżej. Wymagania dotyczące tabletu: procesor ARM 64-bit (ARMv8-A / AArch64), pamięć RAM: co najmniej 4 GB, zalecane więcej. Pamięć wewnętrzna: zalecane 64 GB lub więcej (dla pakietów Medium i Full — 128 GB lub więcej). Wymagany jest wbudowany moduł GPS. Android: wersja 14 lub nowsza. Osobiście polecam serię Samsung Tab 11."
+          - listitem [ref=e727]:
+            - article [ref=e729]:
+              - generic [ref=e730]:
+                - generic [ref=e731]: "2"
+                - generic [ref=e732]:
+                  - paragraph [ref=e733]: Etap 2
+                  - heading "Otrzymanie kodu" [level=4] [ref=e1415]
+              - paragraph [ref=e735]: "Оплатіть вибраний пакет на рахунок 47-1020-4144-0000-6102-0246-6241 (PKO Bank, Польща, валюта PLN; рахунок у EURO: 38-1020-4144-0000-6002-0246-6258) або за номером телефону +48576222842. У призначенні платежу обов’язково вкажіть свій номер телефону Viber або WhatsApp (наприклад, +380XXXXXXXXX - Viber; +380XXXXXXXXX - WhatsApp). Після зарахування оплати власник сайту надішле код доступу до вибраного пакета на вказаний номер телефону."
+          - listitem [ref=e736]:
+            - article [ref=e738]:
+              - generic [ref=e739]:
+                - generic [ref=e740]: "3"
+                - generic [ref=e741]:
+                  - paragraph [ref=e742]: Etap 3
+                  - heading "Wprowadzanie kodu" [level=4] [ref=e1416]
+              - paragraph [ref=e744]: Wprowadź kod w odpowiedniej karcie i kliknij „Sprawdź kod”.
+          - listitem [ref=e745]:
+            - article [ref=e747]:
+              - generic [ref=e748]:
+                - generic [ref=e749]: "4"
+                - generic [ref=e750]:
+                  - paragraph [ref=e751]: Etap 4
+                  - heading "Pobieranie" [level=4] [ref=e1417]
+              - paragraph [ref=e753]: Після успішної перевірки натисніть активну кнопку «Завантажити», щоб перейти до встановлення та завантаження пакета.
+          - listitem [ref=e754]:
+            - article [ref=e756]:
+              - generic [ref=e757]:
+                - generic [ref=e758]: "5"
+                - generic [ref=e759]:
+                  - paragraph [ref=e760]: Etap 5
+                  - heading "Instalacja" [level=4] [ref=e1418]
+              - paragraph [ref=e762]: Встановіть пакет додатків на свій планшет. Відеоінструкція знаходиться по встановленню пакета нижче, а також у ТікТок відео @tirnavigation власника сайту.
+      - generic [ref=e765]:
+        - heading "Instrukcja wideo instalacji nawigacji" [level=3] [ref=e1419]
+        - iframe [ref=e768]:
+          - generic [ref=f1e1]:
+            - generic "Проигрыватель YouTube" [ref=f1e3]
+            - generic [ref=f1e5]:
+              - generic:
+                - generic:
+                  - generic [ref=f1e6] [cursor=pointer]
+                  - button "Воспроизвести видео" [ref=f1e10] [cursor=pointer]
+                  - button "Скрыть панель управления" [ref=f1e12] [cursor=pointer]
+                  - generic [ref=f1e14]:
+                    - generic [ref=f1e21]:
+                      - generic [ref=f1e22]:
+                        - link "tirnavigation.com" [ref=f1e23] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=xpFfKJjizi0
+                        - link "tirnavigation" [ref=f1e24] [cursor=pointer]:
+                          - /url: /channel/UC9oRjhvclzNWKARy-iIErsw
+                      - generic [ref=f1e26]:
+                        - button [ref=f1e27] [cursor=pointer]
+                        - generic [ref=f1e29]:
+                          - generic: tirnavigation
+                          - generic: Нет подписчиков
+                    - generic [ref=f1e30]:
+                      - button "Коп. ссылку" [ref=f1e33] [cursor=pointer]
+                      - link "Посмотреть на YouTube" [ref=f1e44] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=xpFfKJjizi0
+                        - generic [ref=f1e45]: Смотреть на
+    - generic [ref=e770]:
+      - generic [ref=e772]:
+        - heading "Do czego służy kierowcy?" [level=2] [ref=e1420]
+        - paragraph [ref=e774]: Praktyczne zastosowania tabletu w pracy i podczas odpoczynku
+      - generic [ref=e775]:
+        - article [ref=e777]:
+          - generic [ref=e783]:
+            - heading "Planowanie trasy" [level=3] [ref=e1421]
+            - paragraph [ref=e785]: Wyznaczanie i przesyłanie tras między aplikacjami nawigacyjnymi.
+        - article [ref=e787]:
+          - generic [ref=e791]:
+            - heading "Nawigacja dla samochodu ciężarowego" [level=3] [ref=e1422]
+            - paragraph [ref=e793]: Trasy uwzględniające parametry TIR i ograniczenia dla ciężarówek.
+        - article [ref=e795]:
+          - generic [ref=e800]:
+            - heading "Wyszukiwanie adresów i firm" [level=3] [ref=e1423]
+            - paragraph [ref=e802]: Szybkie wyszukiwanie klientów, magazynów, serwisów i stacji paliw na trasie.
+        - article [ref=e804]:
+          - generic [ref=e809]:
+            - heading "Wyszukiwanie przydatnych miejsc w trasie" [level=3] [ref=e1424]
+            - paragraph [ref=e811]: Parkingi, miejsca odpoczynku i inne obiekty dla kierowców ciężarówek.
+        - article [ref=e813]:
+          - generic [ref=e820]:
+            - heading "Filmy i telewizja podczas odpoczynku" [level=3] [ref=e1425]
+            - paragraph [ref=e822]: Oglądanie materiałów wideo i TV przez obsługiwane aplikacje multimedialne.
+        - article [ref=e824]:
+          - generic [ref=e831]:
+            - heading "Praca z trasami i innymi danymi" [level=3] [ref=e1426]
+            - paragraph [ref=e833]: Konwersja i przesyłanie informacji o trasach między aplikacjami.
+    - generic [ref=e835]:
+      - generic [ref=e837]:
+        - heading "Uchwyty do tabletu" [level=2] [ref=e1427]
+        - paragraph [ref=e839]: Bezpieczne mocowanie tabletu w kabinie ciężarówki podczas jazdy
+      - generic [ref=e840]:
+        - article [ref=e842]:
+          - heading "Uchwyt na szybę" [level=3] [ref=e1428]
+          - paragraph [ref=e849]: Solidny uchwyt z przyssawką do wygodnego ustawienia tabletu przed kierowcą.
+        - article [ref=e851]:
+          - heading "Uchwyt na deskę rozdzielczą" [level=3] [ref=e1429]
+          - paragraph [ref=e859]: Mocowanie na desce rozdzielczej zapewniające stabilne położenie podczas jazdy.
+        - article [ref=e861]:
+          - heading "Inne kompatybilne opcje" [level=3] [ref=e1430]
+          - paragraph [ref=e867]: Alternatywne rodzaje uchwytów zależnie od modelu tabletu i kabiny pojazdu.
+      - generic [ref=e870]:
+        - heading "Dobierzemy uchwyt do Twojego pojazdu" [level=3] [ref=e1431]
+        - paragraph [ref=e872]: Podaj model tabletu i typ kabiny, a zaproponujemy kompatybilne rozwiązanie.
+        - link "Dobierz uchwyt" [ref=e1432] [cursor=pointer]:
+          - /url: "#contact"
+    - generic [ref=e877]:
+      - generic [ref=e879]:
+        - heading "Zobacz tablet w działaniu" [level=2] [ref=e1433]
+        - paragraph [ref=e881]: Krótko pokażemy możliwości tabletu, nawigację i aplikacje przydatne kierowcy w trasie.
+      - status [ref=e885]:
+        - generic [ref=e886]: "Завантаження відео: Відео про планшет для далекобійників"
+    - generic [ref=e892]:
+      - generic [ref=e894]:
+        - heading "Jak zamówić" [level=2] [ref=e1434]
+        - paragraph [ref=e896]: Trzy proste kroki do gotowego tabletu dla TIR
+      - generic [ref=e897]:
+        - article [ref=e900]:
+          - generic [ref=e901]: "1"
+          - heading "Wybierz tablet" [level=3] [ref=e1435]
+          - paragraph [ref=e903]: Wybierz model Samsung Galaxy Tab, który najlepiej odpowiada Twoim potrzebom.
+        - article [ref=e905]:
+          - generic [ref=e906]: "2"
+          - heading "Powiedz, jakich aplikacji potrzebujesz" [level=3] [ref=e1436]
+          - paragraph [ref=e908]: Ustal minimalny pakiet lub dodaj dodatkowe aplikacje na życzenie.
+        - article [ref=e910]:
+          - generic [ref=e911]: "3"
+          - heading "Skontaktuj się z nami i ustal konfigurację" [level=3] [ref=e1437]
+          - paragraph [ref=e913]: Zadzwoń, napisz w komunikatorze lub wypełnij formularz, a przygotujemy Twój zestaw.
+      - generic [ref=e916]:
+        - heading "Gotowy, aby zacząć?" [level=3] [ref=e1438]
+        - paragraph [ref=e918]: "Skontaktuj się z nami: ustalimy konfigurację i odpowiemy na wszystkie pytania."
+        - link "Zamów tablet" [ref=e1439] [cursor=pointer]:
+          - /url: "#contact"
+    - generic [ref=e923]:
+      - generic [ref=e925]:
+        - heading "Zamów tablet" [level=2] [ref=e1440]
+        - paragraph [ref=e927]: "Wypełnij formularz lub skontaktuj się z nami bezpośrednio: odpowiemy i pomożemy dobrać konfigurację"
+      - generic [ref=e928]:
+        - generic [ref=e930]:
+          - heading "Szybki kontakt" [level=3] [ref=e1441]
+          - paragraph [ref=e932]: Kliknij przycisk, a odpowiemy i pomożemy dobrać konfigurację.
+          - generic [ref=e934]:
+            - link "Zadzwoń — +48 576 222 842" [ref=e1442] [cursor=pointer]:
+              - /url: tel:+48576222842
+            - link "Viber — +48 576 222 842" [ref=e939] [cursor=pointer]:
+              - /url: viber://chat?number=%2B48576222842
+            - link "WhatsApp — +48 576 222 842" [ref=e943] [cursor=pointer]:
+              - /url: https://wa.me/48576222842
+          - generic [ref=e947]:
+            - paragraph [ref=e948]:
+              - text: "Telefon:"
+              - link "+48 576 222 842" [ref=e949] [cursor=pointer]:
+                - /url: tel:+48576222842
+            - paragraph [ref=e950]:
+              - text: "Viber:"
+              - link "+48 576 222 842" [ref=e951] [cursor=pointer]:
+                - /url: viber://chat?number=%2B48576222842
+            - paragraph [ref=e952]:
+              - text: "WhatsApp:"
+              - link "+48 576 222 842" [ref=e953] [cursor=pointer]:
+                - /url: https://wa.me/48576222842
+        - generic [ref=e955]:
+          - heading "Formularz zamówienia" [level=3] [ref=e1443]
+          - generic [ref=e957]:
+            - generic [ref=e958]:
+              - generic [ref=e959]:
+                - generic [ref=e960]: Imię*
+                - textbox "Imię" [ref=e1444]:
+                  - /placeholder: Twoje imię
+              - generic [ref=e962]:
+                - generic [ref=e963]: Telefon*
+                - paragraph [ref=e964]: "Формат: +48 576 222 842"
+                - textbox "Telefon" [ref=e1445]:
+                  - /placeholder: +48 576 222 842
+            - generic [ref=e966]:
+              - generic [ref=e967]: Viber / WhatsApp/telephone
+              - paragraph [ref=e968]: Wybierz dogodny komunikator do kontaktu
+              - radiogroup [ref=e969]:
+                - generic [ref=e970] [cursor=pointer]:
+                  - radio "Telefon" [ref=e1446]
+                  - text: Telefon
+                - generic [ref=e972] [cursor=pointer]:
+                  - radio "Viber / WhatsApp/telephone Viber" [ref=e973]
+                  - text: Viber
+                - generic [ref=e974] [cursor=pointer]:
+                  - radio "WhatsApp" [ref=e975]
+                  - text: WhatsApp
+            - generic [ref=e976]:
+              - generic [ref=e977]: Планшет*
+              - combobox "Планшет" [ref=e978]:
+                - option "Wybierz model" [selected]
+                - option "Samsung Galaxy Tab A11 4/64"
+                - option "Samsung Galaxy Tab A11 LTE 4/64 5G"
+                - option "Samsung Galaxy Tab A11 8/128"
+                - option "Samsung Galaxy Tab A11 LTE 8/128 5G"
+                - option "Samsung Galaxy Tab A11+ 6/128"
+                - option "Samsung Galaxy Tab A11+ LTE 6/128 5G"
+                - option "Nie jestem zdecydowany"
+            - generic [ref=e979]:
+              - generic [ref=e980]: LTE
+              - paragraph [ref=e981]: Czy potrzebujesz internetu mobilnego w tablecie?
+              - radiogroup [ref=e982]:
+                - generic [ref=e983] [cursor=pointer]:
+                  - radio "LTE Tak" [ref=e1447]
+                  - text: Tak
+                - generic [ref=e985] [cursor=pointer]:
+                  - radio "Nie" [ref=e1448]
+                  - text: Nie
+                - generic [ref=e987] [cursor=pointer]:
+                  - radio "Potrzebuję konsultacji" [ref=e1449]
+                  - text: Potrzebuję konsultacji
+            - generic [ref=e989]:
+              - generic [ref=e990]: Uchwyty
+              - radiogroup [ref=e991]:
+                - generic [ref=e992] [cursor=pointer]:
+                  - radio "Uchwyty Tak" [ref=e1450]
+                  - text: Tak
+                - generic [ref=e994] [cursor=pointer]:
+                  - radio "Nie" [ref=e1451]
+                  - text: Nie
+                - generic [ref=e996] [cursor=pointer]:
+                  - radio "Potrzebuję konsultacji" [ref=e1452]
+                  - text: Potrzebuję konsultacji
+            - generic [ref=e998]:
+              - generic [ref=e999]: Dodatkowe aplikacje
+              - radiogroup [ref=e1000]:
+                - generic [ref=e1001] [cursor=pointer]:
+                  - radio "Dodatkowe aplikacje Tak" [ref=e1453]
+                  - text: Tak
+                - generic [ref=e1003] [cursor=pointer]:
+                  - radio "Nie" [ref=e1454]
+                  - text: Nie
+                - generic [ref=e1005] [cursor=pointer]:
+                  - radio "Potrzebuję konsultacji" [ref=e1455]
+                  - text: Potrzebuję konsultacji
+            - generic [ref=e1007]:
+              - generic [ref=e1008]: Wiadomość
+              - textbox "Wiadomość" [ref=e1456]:
+                - /placeholder: Dodatkowe życzenia, pytania lub szczegóły zamówienia...
+            - button "Zamów" [ref=e1457]
+            - paragraph [ref=e1011]: Klikając „Zamów”, wyrażasz zgodę na przetwarzanie danych kontaktowych w celu kontaktu w sprawie zamówienia.
+    - generic [ref=e1013]:
+      - generic [ref=e1015]:
+        - heading "Często zadawane pytania" [level=2] [ref=e1458]
+        - paragraph [ref=e1017]: Odpowiedzi na najczęstsze pytania dotyczące tabletów i konfiguracji
+      - generic [ref=e1020]:
+        - generic [ref=e1021]:
+          - heading [level=3] [ref=e1459]:
+            - button "Jakie tablety są dostępne?" [expanded] [ref=e1460]
+          - paragraph [ref=e1029]: Oferujemy Samsung Galaxy Tab A11 4/64 i 8/128, Samsung Galaxy Tab A11 5G 4/64 i 8/128 oraz Samsung Galaxy Tab A11+ 6/128 5G lub zwykły Wi-Fi. Każdy tablet można zamówić jako gotowy zestaw z aplikacjami dla kierowców.
+        - generic [ref=e1030]:
+          - heading [level=3] [ref=e1461]:
+            - button "Jakie aplikacje są instalowane?" [ref=e1462]
+          - paragraph [ref=e1036]: Minimalny pakiet obejmuje aplikacje nawigacyjne (Sygic Truck, iGO Primo NextGen, IGO World NextGen, IGO Avic NextGen, TomTom Go Truck, Google Maps na tabletach w konfiguracji pamięci 8/128, a w konfiguracji 4/64 (Sygic Truck, IGO World NextGen, TomTom Go Truck, Google Maps), aplikacje dla kierowców (CamSam plus, LKW App, TachoPlus, Droid Dash Cam (wideorejestrator)), narzędzia do tras (Map2geo) oraz aplikacje multimedialne (Lift, Football Live, HD Spin TV, Anwap Movies, AllaTV, IPTV Pro, YouTube Premium bez reklam). Dokładna lista jest ustalana podczas zamówienia.
+        - generic [ref=e1037]:
+          - heading [level=3] [ref=e1463]:
+            - button "Czy można zainstalować inne aplikacje?" [ref=e1464]
+          - paragraph [ref=e1043]: Tak, na Twoje życzenie możemy zainstalować dodatkowe aplikacje, w tym nawigacyjne, takie jak Eurowag lub Odysseus. Powiedz nam, czego potrzebujesz, a ustalimy konfigurację.
+        - generic [ref=e1044]:
+          - heading [level=3] [ref=e1465]:
+            - button "Czy można zamówić tablet z LTE (5G)?" [ref=e1466]
+          - paragraph [ref=e1050]: Tak, dostępne są modele Samsung Galaxy Tab A11 LTE i Samsung Galaxy Tab A11+ LTE z obsługą internetu mobilnego. To wygodne dla nawigacji i łączności w trasie bez Wi-Fi.
+        - generic [ref=e1051]:
+          - heading [level=3] [ref=e1467]:
+            - button "Czy można zamówić uchwyt?" [ref=e1468]
+          - paragraph [ref=e1057]: Tak, dobierzemy uchwyt do Twojego pojazdu i modelu tabletu. Dostępne są wersje na szybę, deskę rozdzielczą i inne kompatybilne rozwiązania.
+        - generic [ref=e1058]:
+          - heading [level=3] [ref=e1469]:
+            - button "Czy można zainstalować dodatkową nawigację?" [ref=e1470]
+          - paragraph [ref=e1064]: Tak, na życzenie można dodać inne aplikacje nawigacyjne, na przykład Odysseus lub Eurowag. Skontaktuj się z nami, a pomożemy dobrać optymalną konfigurację.
+        - generic [ref=e1065]:
+          - heading [level=3] [ref=e1471]:
+            - button "Jak zamówić tablet?" [ref=e1472]
+          - paragraph [ref=e1071]: Wybierz model tabletu, poinformuj nas, jakich aplikacji potrzebujesz, i skontaktuj się telefonicznie, przez Viber, WhatsApp lub formularz na stronie. Ustalimy zestaw i szczegóły dostawy.
+        - generic [ref=e1072]:
+          - heading [level=3] [ref=e1473]:
+            - button "Jak skontaktować się ze sprzedawcą?" [ref=e1474]
+          - paragraph [ref=e1078]: Zadzwoń pod +48 576 222 842, napisz w Viber lub WhatsApp pod tym samym numerem albo wypełnij formularz zamówienia na tej stronie.
+        - generic [ref=e1079]:
+          - heading [level=3] [ref=e1475]:
+            - button "Jak dokonać płatności?" [ref=e1476]
+          - paragraph [ref=e1085]: "Płatność odbywa się przelewem bankowym na konto sprzedawcy 47-1020-4144-0000-6102-0246-6241 (PKO Bank, Polska, waluta PLN; rachunek w EUR: 38-1020-4144-0000-6002-0246-6258) lub pod numerem telefonu +48576222842. Pamiętaj o wpisaniu tytułu przelewu (numer telefonu, model tabletu, uchwyt). Po dokonaniu płatności zamówiony tablet zostanie wysłany do wskazanego przez Ciebie paczkomatu InPost lub na podany adres. W tytule przelewu należy podać numer telefonu, zamówiony model tabletu oraz uchwyt, jeśli jest również zamawiany. Tytuł powinien wyglądać tak: [numer telefonu] [model tabletu] [uchwyt], na przykład: 123456789, Samsung Galaxy Tab A11+ LTE, uchwyt (jeśli uchwyt nie jest zamawiany, pozostaw to pole puste)."
+        - generic [ref=e1086]:
+          - heading [level=3] [ref=e1477]:
+            - button "Jak odbywa się dostawa?" [ref=e1478]
+          - paragraph [ref=e1092]: Dostawa odbywa się przez paczkomat InPost, DPD lub na wskazany przez Ciebie adres.
+        - generic [ref=e1093]:
+          - heading [level=3] [ref=e1479]:
+            - button "Czy dostawa poza granice Polski jest możliwa?" [ref=e1480]
+          - paragraph [ref=e1099]: Tak, dostawa poza granice Polski jest realizowana przez firmy kurierskie InPost i DPD na wskazany adres po dokonaniu płatności.
+  - contentinfo [ref=e1100]:
+    - generic [ref=e1103]:
+      - heading "Gotowy zamówić tablet dla TIR?" [level=2] [ref=e1481]
+      - paragraph [ref=e1105]: "Skontaktuj się z nami: dobierzemy model, aplikacje i uchwyt"
+      - generic [ref=e1106]:
+        - link "Zamów tablet" [ref=e1482] [cursor=pointer]:
+          - /url: "#contact"
+        - link "+48 576 222 842" [ref=e1110] [cursor=pointer]:
+          - /url: tel:+48576222842
+    - generic [ref=e1113]:
+      - generic [ref=e1114]:
+        - generic [ref=e1115]:
+          - generic [ref=e1124]:
+            - generic [ref=e1125]: TRUCK TAB
+            - generic [ref=e1126]: EUROPE
+          - paragraph [ref=e1127]: Gotowe zestawy multimedialno-nawigacyjne Samsung Galaxy Tab dla kierowców TIR i ciężarówek.
+          - paragraph [ref=e1128]: Tablety Samsung dla kierowców ciężarówek w Europie
+        - generic [ref=e1129]:
+          - heading "Sekcje" [level=2] [ref=e1483]
+          - list [ref=e1131]:
+            - listitem [ref=e1132]:
+              - link "Strona główna" [ref=e1484] [cursor=pointer]:
+                - /url: "#hero"
+            - listitem [ref=e1134]:
+              - link "Tablety" [ref=e1485] [cursor=pointer]:
+                - /url: "#products"
+            - listitem [ref=e1136]:
+              - link "Aplikacje" [ref=e1486] [cursor=pointer]:
+                - /url: "#applications"
+            - listitem [ref=e1138]:
+              - link "Pobieranie" [ref=e1487] [cursor=pointer]:
+                - /url: "#downloads"
+            - listitem [ref=e1140]:
+              - link "Uchwyty" [ref=e1488] [cursor=pointer]:
+                - /url: "#mounts"
+            - listitem [ref=e1142]:
+              - link "Wideo" [ref=e1489] [cursor=pointer]:
+                - /url: "#video"
+            - listitem [ref=e1144]:
+              - link "FAQ" [ref=e1145] [cursor=pointer]:
+                - /url: "#faq"
+            - listitem [ref=e1146]:
+              - link "Kontakt" [ref=e1490] [cursor=pointer]:
+                - /url: "#contact"
+        - generic [ref=e1148]:
+          - heading "Kontakt" [level=2] [ref=e1491]
+          - list [ref=e1150]:
+            - listitem [ref=e1151]:
+              - link "Telefon +48 576 222 842" [ref=e1492] [cursor=pointer]:
+                - /url: tel:+48576222842
+                - generic [ref=e1155]:
+                  - generic [ref=e1156]: Telefon
+                  - text: +48 576 222 842
+            - listitem [ref=e1157]:
+              - link "Viber +48 576 222 842" [ref=e1158] [cursor=pointer]:
+                - /url: viber://chat?number=%2B48576222842
+                - generic [ref=e1159]: Viber
+                - text: +48 576 222 842
+            - listitem [ref=e1160]:
+              - link "WhatsApp +48 576 222 842" [ref=e1161] [cursor=pointer]:
+                - /url: https://wa.me/48576222842
+                - generic [ref=e1162]: WhatsApp
+                - text: +48 576 222 842
+      - generic [ref=e1164]:
+        - paragraph [ref=e1165]: © 2026 TRUCK TAB EUROPE. Wszelkie prawa zastrzeżone.
+        - paragraph [ref=e1166]: Aplikacje i usługi innych firm są własnością ich twórców.
+  - button "Open Next.js Dev Tools" [ref=e1172] [cursor=pointer]
+  - alert [ref=e1333]

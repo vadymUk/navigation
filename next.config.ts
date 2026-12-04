@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  allowedDevOrigins: ["192.168.0.190"],
+  allowedDevOrigins: ["192.168.0.190", "172.20.10.5"],
   poweredByHeader: false,
   images: {
     // AVIF ~30-50% менший за JPEG, WebP — фолбек
