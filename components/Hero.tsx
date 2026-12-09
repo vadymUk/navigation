@@ -54,15 +54,14 @@ export function Hero() {
           </div>
 
           <h1 className="animate-fade-in-up text-[1.65rem] font-bold leading-[1.15] tracking-tight text-foreground min-[375px]:text-3xl sm:text-4xl lg:text-5xl xl:text-[3.25rem] [animation-delay:80ms]">
-            Samsung Galaxy Tab для далекобійників по Європі
+            Навігація IGO NextGen, TomTom і Sygic Truck на планшетах Samsung для
+            далекобійників у Європі
           </h1>
 
           <p className="animate-fade-in-up mx-auto mt-4 max-w-xl text-[0.9375rem] leading-relaxed text-muted [animation-delay:160ms] sm:mt-5 sm:text-lg lg:mx-0">
-            Купуєте не просто планшет — а{" "}
-            <strong className="font-semibold text-foreground">
-              готовий навігаційно-мультимедійний комплект
-            </strong>{" "}
-            для кабіни вантажівки. Програми вже встановлені — підключай і їдь.
+            Готові до роботи планшети Samsung Galaxy Tab із встановленими
+            навігаційними програмами iGO, TomTom GO та Sygic Truck, а також
+            корисними Android-додатками для роботи й відпочинку водіїв TIR.
           </p>
 
           <div className="animate-fade-in-up mt-6 grid grid-cols-2 gap-2 [animation-delay:240ms] sm:gap-3 lg:max-w-lg">

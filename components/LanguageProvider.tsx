@@ -30,8 +30,10 @@ const translations: Record<Exclude<Language, "uk">, Record<string, string>> = {
     "Замовити планшет": "Заказать планшет",
     "Готовий планшетний комплект для TIR":
       "Готовый планшетный комплект для TIR",
-    "Samsung Galaxy Tab для далекобійників по Європі":
-      "Samsung Galaxy Tab для дальнобойщиков по Европе",
+    "Навігація IGO NextGen, TomTom і Sygic Truck на планшетах Samsung для далекобійників у Європі":
+      "Навигация IGO NextGen, TomTom и Sygic Truck на планшетах Samsung для дальнобойщиков в Европе",
+    "Готові до роботи планшети Samsung Galaxy Tab із встановленими навігаційними програмами iGO, TomTom GO та Sygic Truck, а також корисними Android-додатками для роботи й відпочинку водіїв TIR.":
+      "Готовые к работе планшеты Samsung Galaxy Tab с установленными навигационными программами iGO, TomTom GO и Sygic Truck, а также полезными Android-приложениями для работы и отдыха водителей TIR.",
     "Навігація для TIR": "Навигация для TIR",
     "Програми для водія": "Программы для водителя",
     "Фільми та TV": "Фильмы и TV",
@@ -60,15 +62,13 @@ const translations: Record<Exclude<Language, "uk">, Record<string, string>> = {
       "Где ввести код и как скачать пакет?",
     "Введіть отриманий код у картці оплаченого пакета й натисніть «Перевірити код». Коли код підтвердиться, стане доступною кнопка «Завантажити».":
       "Введите полученный код в карточке оплаченного пакета и нажмите «Проверить код». После подтверждения кода станет доступна кнопка «Скачать».",
-    "Що робити, якщо код не підходить?":
-      "Что делать, если код не подходит?",
+    "Що робити, якщо код не підходить?": "Что делать, если код не подходит?",
     "Переконайтеся, що вводите код у картці того пакета, для якого його отримали, та перевірте введені символи. Якщо помилка повторюється, зв’яжіться з продавцем через Viber або WhatsApp за номером +48576222842.":
       "Убедитесь, что вводите код в карточке пакета, для которого его получили, и проверьте введённые символы. Если ошибка повторяется, свяжитесь с продавцом через Viber или WhatsApp по номеру +48576222842.",
     "Які вимоги до планшета?": "Какие требования к планшету?",
     "Потрібні ARM 64-bit, Android 14 або новіша, вбудований GPS та щонайменше 4 ГБ RAM. Рекомендовано 64 ГБ вбудованої пам’яті; для Medium і Full — від 128 ГБ.":
       "Требуются ARM 64-bit, Android 14 или новее, встроенный GPS и не менее 4 ГБ оперативной памяти. Рекомендуется 64 ГБ встроенной памяти; для Medium и Full — от 128 ГБ.",
-    "Як встановити завантажений пакет?":
-      "Как установить загруженный пакет?",
+    "Як встановити завантажений пакет?": "Как установить загруженный пакет?",
     "Після завантаження дотримуйтеся інструкцій встановлення нижче та відеоінструкції в цьому розділі. Відео також доступне у TikTok @tirnavigation.":
       "После загрузки следуйте инструкции по установке ниже и видеоинструкции в этом разделе. Видео также доступно в TikTok @tirnavigation.",
     "Оберіть потрібний пакет навігаційних програм. Оплатіть його на рахунок 47-1020-4144-0000-6102-0246-6241 (PKO Bank, Польща, валюта PLN; рахунок у EURO: 38-1020-4144-0000-6002-0246-6258) або за номером телефону +48576222842. У призначенні платежу обов’язково вкажіть свій номер телефону (наприклад, +380XXXXXXXXX; також можна зв’язатися через Viber, WhatsApp або Telegram). Після зарахування оплати власник сайту надішле код доступу до вибраного пакета на вказаний номер телефону. Введіть код доступу та завантажте готовий комплект для свого планшета. Далі дотримуйтеся інструкції зі встановлення пакета нижче та перегляньте відеоінструкцію на сайті або у TikTok @tirnavigation.":
@@ -100,7 +100,7 @@ const translations: Record<Exclude<Language, "uk">, Record<string, string>> = {
     "До пакета входить": "В пакет входит",
     "Повний перелік програм": "Полный список программ",
     "Показати перелік програм": "Показать список программ",
-    "Ціна": "Цена",
+    Ціна: "Цена",
     "CamSam Plus-радар": "CamSam Plus — радар",
     "Map2geo-перенос координат": "Map2geo — перенос координат",
     "IPTV-Pro-телепередачі": "IPTV-Pro — телепередачи",
@@ -129,7 +129,7 @@ const translations: Record<Exclude<Language, "uk">, Record<string, string>> = {
     "Завантажте комплект": "Скачайте комплект",
     "Після успішної перевірки натисніть кнопку завантаження.":
       "После успешной проверки нажмите кнопку загрузки.",
-    "Відеоінструкція": "Видеоинструкция",
+    Відеоінструкція: "Видеоинструкция",
     "Відеоінструкцію буде додано пізніше.":
       "Видеоинструкция будет добавлена позже.",
     "Як завантажити та встановити навігацію":
@@ -152,7 +152,7 @@ const translations: Record<Exclude<Language, "uk">, Record<string, string>> = {
       "После успешной проверки нажмите активную кнопку «Скачать», чтобы перейти в папку пакета на Google Диске.",
     "Після успішної перевірки натисніть активну кнопку «Завантажити», щоб перейти до завантаження пакета.":
       "После успешной проверки нажмите активную кнопку «Скачать», чтобы загрузить пакет.",
-    "Встановлення": "Установка",
+    Встановлення: "Установка",
     "Завантажте файли та виконайте інструкцію зі встановлення для вибраного пакета.":
       "Скачайте файлы и следуйте инструкции по установке выбранного пакета.",
     "Завантажте файли та виконайте інструкцію зі встановлення для вибраного пакета. Відеоінструкція знаходиться по встановленню пакета нижче, а також у ТікТок відео @tirnavigation власника сайту.":
@@ -181,11 +181,6 @@ const translations: Record<Exclude<Language, "uk">, Record<string, string>> = {
     "Не визначився": "Не определился",
     "Потрібна консультація": "Нужна консультация",
     Телефон: "Телефон",
-    "Купуєте не просто планшет — а": "Вы покупаете не просто планшет, а",
-    "готовий навігаційно-мультимедійний комплект":
-      "готовый навигационно-мультимедийный комплект",
-    "для кабіни вантажівки. Програми вже встановлені — підключай і їдь.":
-      "для кабины грузовика. Программы уже установлены: подключайте и отправляйтесь в путь.",
     "Як замовити:": "Как заказать:",
     "оберіть модель → зв'яжіться з нами → отримайте готовий":
       "выберите модель → свяжитесь с нами → получите готовый",
@@ -497,8 +492,10 @@ const translations: Record<Exclude<Language, "uk">, Record<string, string>> = {
     Замовити: "Zamów",
     "Замовити планшет": "Zamów tablet",
     "Готовий планшетний комплект для TIR": "Gotowy zestaw tabletu dla TIR",
-    "Samsung Galaxy Tab для далекобійників по Європі":
-      "Samsung Galaxy Tab dla kierowców ciężarówek w Europie",
+    "Навігація IGO NextGen, TomTom і Sygic Truck на планшетах Samsung для далекобійників у Європі":
+      "Nawigacja IGO NextGen, TomTom i Sygic Truck na tabletach Samsung dla kierowców ciężarówek w Europie",
+    "Готові до роботи планшети Samsung Galaxy Tab із встановленими навігаційними програмами iGO, TomTom GO та Sygic Truck, а також корисними Android-додатками для роботи й відпочинку водіїв TIR.":
+      "Gotowe do pracy tablety Samsung Galaxy Tab z zainstalowanymi aplikacjami nawigacyjnymi iGO, TomTom GO i Sygic Truck oraz przydatnymi aplikacjami na Androida do pracy i wypoczynku kierowców TIR.",
     "Навігація для TIR": "Nawigacja dla TIR",
     "Програми для водія": "Aplikacje dla kierowcy",
     "Фільми та TV": "Filmy i TV",
@@ -527,15 +524,13 @@ const translations: Record<Exclude<Language, "uk">, Record<string, string>> = {
       "Gdzie wpisać kod i jak pobrać pakiet?",
     "Введіть отриманий код у картці оплаченого пакета й натисніть «Перевірити код». Коли код підтвердиться, стане доступною кнопка «Завантажити».":
       "Wpisz otrzymany kod w karcie opłaconego pakietu i kliknij „Sprawdź kod”. Po potwierdzeniu kodu dostępny będzie przycisk „Pobierz”.",
-    "Що робити, якщо код не підходить?":
-      "Co zrobić, jeśli kod nie działa?",
+    "Що робити, якщо код не підходить?": "Co zrobić, jeśli kod nie działa?",
     "Переконайтеся, що вводите код у картці того пакета, для якого його отримали, та перевірте введені символи. Якщо помилка повторюється, зв’яжіться з продавцем через Viber або WhatsApp за номером +48576222842.":
       "Upewnij się, że wpisujesz kod w karcie pakietu, którego dotyczy, i sprawdź wpisane znaki. Jeśli problem się powtarza, skontaktuj się ze sprzedawcą przez Viber lub WhatsApp pod numerem +48576222842.",
     "Які вимоги до планшета?": "Jakie wymagania musi spełniać tablet?",
     "Потрібні ARM 64-bit, Android 14 або новіша, вбудований GPS та щонайменше 4 ГБ RAM. Рекомендовано 64 ГБ вбудованої пам’яті; для Medium і Full — від 128 ГБ.":
       "Tablet musi mieć procesor ARM 64-bit, system Android 14 lub nowszy, wbudowany GPS i co najmniej 4 GB RAM. Zalecana pamięć wewnętrzna to 64 GB; dla pakietów Medium i Full — minimum 128 GB.",
-    "Як встановити завантажений пакет?":
-      "Jak zainstalować pobrany pakiet?",
+    "Як встановити завантажений пакет?": "Jak zainstalować pobrany pakiet?",
     "Після завантаження дотримуйтеся інструкцій встановлення нижче та відеоінструкції в цьому розділі. Відео також доступне у TikTok @tirnavigation.":
       "Po pobraniu postępuj zgodnie z instrukcją instalacji poniżej i obejrzyj film instruktażowy w tej sekcji. Film jest również dostępny na TikToku @tirnavigation.",
     "Оберіть потрібний пакет навігаційних програм. Оплатіть його на рахунок 47-1020-4144-0000-6102-0246-6241 (PKO Bank, Польща, валюта PLN; рахунок у EURO: 38-1020-4144-0000-6002-0246-6258) або за номером телефону +48576222842. У призначенні платежу обов’язково вкажіть свій номер телефону (наприклад, +380XXXXXXXXX; також можна зв’язатися через Viber, WhatsApp або Telegram). Після зарахування оплати власник сайту надішле код доступу до вибраного пакета на вказаний номер телефону. Введіть код доступу та завантажте готовий комплект для свого планшета. Далі дотримуйтеся інструкції зі встановлення пакета нижче та перегляньте відеоінструкцію на сайті або у TikTok @tirnavigation.":
@@ -567,7 +562,7 @@ const translations: Record<Exclude<Language, "uk">, Record<string, string>> = {
     "До пакета входить": "Pakiet zawiera",
     "Повний перелік програм": "Pełna lista aplikacji",
     "Показати перелік програм": "Pokaż listę aplikacji",
-    "Ціна": "Cena",
+    Ціна: "Cena",
     "CamSam Plus-радар": "CamSam Plus — fotoradar",
     "Map2geo-перенос координат": "Map2geo — przenoszenie współrzędnych",
     "IPTV-Pro-телепередачі": "IPTV-Pro — programy telewizyjne",
@@ -596,7 +591,7 @@ const translations: Record<Exclude<Language, "uk">, Record<string, string>> = {
     "Завантажте комплект": "Pobierz zestaw",
     "Після успішної перевірки натисніть кнопку завантаження.":
       "Po pomyślnej weryfikacji kliknij przycisk pobierania.",
-    "Відеоінструкція": "Instrukcja wideo",
+    Відеоінструкція: "Instrukcja wideo",
     "Відеоінструкцію буде додано пізніше.":
       "Instrukcja wideo zostanie dodana później.",
     "Як завантажити та встановити навігацію":
@@ -619,7 +614,7 @@ const translations: Record<Exclude<Language, "uk">, Record<string, string>> = {
       "Po pomyślnej weryfikacji kliknij aktywny przycisk „Pobierz”, aby przejść do folderu pakietu na Dysku Google.",
     "Після успішної перевірки натисніть активну кнопку «Завантажити», щоб перейти до завантаження пакета.":
       "Po pomyślnej weryfikacji kliknij aktywny przycisk „Pobierz”, aby pobrać pakiet.",
-    "Встановлення": "Instalacja",
+    Встановлення: "Instalacja",
     "Завантажте файли та виконайте інструкцію зі встановлення для вибраного пакета.":
       "Pobierz pliki i postępuj zgodnie z instrukcją instalacji wybranego pakietu.",
     "Завантажте файли та виконайте інструкцію зі встановлення для вибраного пакета. Відеоінструкція знаходиться по встановленню пакета нижче, а також у ТікТок відео @tirnavigation власника сайту.":
@@ -648,11 +643,6 @@ const translations: Record<Exclude<Language, "uk">, Record<string, string>> = {
     "Не визначився": "Nie jestem zdecydowany",
     "Потрібна консультація": "Potrzebuję konsultacji",
     Телефон: "Telefon",
-    "Купуєте не просто планшет — а": "Kupujesz nie tylko tablet, ale",
-    "готовий навігаційно-мультимедійний комплект":
-      "gotowy zestaw nawigacyjno-multimedialny",
-    "для кабіни вантажівки. Програми вже встановлені — підключай і їдь.":
-      "do kabiny ciężarówki. Aplikacje są już zainstalowane: podłącz i ruszaj w drogę.",
     "Як замовити:": "Jak zamówić:",
     "оберіть модель → зв'яжіться з нами → отримайте готовий":
       "wybierz model → skontaktuj się z nami → odbierz gotowy",
